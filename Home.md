@@ -1,6 +1,6 @@
 Skład grupy:
 Łukasz Miazek
-Jakub Jankowski
+, Jakub Jankowski
 
 Temat:
 Aplikacja do administrowania towarami i pracownikami magazynu
