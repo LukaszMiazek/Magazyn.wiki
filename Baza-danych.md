@@ -1,4 +1,4 @@
 Projekt bazy danych
 
-![magazyn1](https://user-images.githubusercontent.com/100946540/169707345-1626fe8c-5287-4031-b632-95faaf5619f7.jpg)
+![magazyn2](https://user-images.githubusercontent.com/100946540/170878825-7a5bdb9d-424e-43f1-bceb-7c9942e0ed2f.jpg)
 
